@@ -1,0 +1,5 @@
+name: internal-service-prod
+prod: true
+env:
+  DEBUG: "false"
+  LOG_LEVEL: "Production live"

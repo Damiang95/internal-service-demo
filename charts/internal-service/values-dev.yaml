@@ -1,0 +1,5 @@
+name: internal-service-dev
+prod: false
+env:
+  DEBUG: "true"
+  LOG_LEVEL: "DEBUG MODE"
