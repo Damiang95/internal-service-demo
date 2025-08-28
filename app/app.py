@@ -5,11 +5,9 @@ app = Flask(__name__)
 
 @app.route("/")
 def env():
-    # Determine environment
     prod_flag = os.environ.get("PROD", "false").lower() == "true"
     env_name = "Production" if prod_flag else "Development"
 
-    # Only show relevant app env vars
     debug = os.environ.get("DEBUG", "unknown")
     log_level = os.environ.get("LOG_LEVEL", "unknown")
 
